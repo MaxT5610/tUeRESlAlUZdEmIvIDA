@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti | Mi Universo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="nebulosa-bg"></div>
+    <div class="stars"></div>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+    
+    <div id="pantalla-bienvenida" class="pantalla-bienvenida">
+        <div class="contenido-bienvenida">
+            <h1 class="titulo-intro">Para La Dueña De La Quincena  </h1>
+            <div class="separador-rosa"></div>
+            <p class="subtitulo-intro">Ponte audífonos 🎧</p>
+            <button class="btn-rose" onclick="iniciarExperiencia()">Entrar a Nuestro Universo</button>
+        </div>
+    </div>
+
+    <audio id="reproductor-dinamico"></audio>
+    <audio id="audio-imperfect" loop><source src="audio/imperfect_girl.mp3" type="audio/mpeg"></audio>
+    <audio id="audio-duki" loop><source src="audio/constelacion.mp3" type="audio/mpeg"></audio>
+    <audio id="audio-gongoli" loop><source src="audio/gongoli.mp3" type="audio/mpeg"></audio>
+    
+    <section id="inicio" class="pantalla oculto">
+        <div class="tarjeta-cristal">
+            <h1 class="titulo-principal">Para la niña de los <br><span class="texto-rosa">ojos bonitos</span></h1>
+            <p class="subtitulo-suave">Bienvenida a tu universo</p>
+            
+            <nav class="menu-grid">
+                <button class="card-menu" onclick="irA('cumple')">
+                    <div class="icon-box">🌟</div>
+                    <span>Cumpleaños</span>
+                </button>
+                <button class="card-menu" onclick="irA('frases')">
+                    <div class="icon-box">💭</div>
+                    <span>Nuestra Historia</span>
+                </button>
+                <button class="card-menu" onclick="irA('refugio')">
+                    <div class="icon-box">🏠</div>
+                    <span>Refugio</span>
+                </button>
+                <button class="card-menu special" onclick="irA('aniversario')">
+                    <div class="icon-box">✨</div>
+                    <span>Sorpresa</span>
+                </button>
+                <button class="card-menu special" style="border-color: #fffac1;" onclick="irA('vlog')">
+                    <div class="icon-box">🕯️</div>
+                    <span>Tú eres mi luz</span>
+                </button>
+            </nav>
+        </div>
+    </section>
+
+    <section id="cumple" class="pantalla oculto">
+        <div class="fondo-imagen-fija" style="background-image: url('imagenes/fondo_estrellas.jpg'); opacity: 0.5;"></div>
+        <button class="btn-volver" onclick="irA('inicio')"><i class="fas fa-arrow-left"></i></button>
+        
+        <div class="contenedor-carta scroll-suave">
+            <h1 class="titulo-elegante">Feliz Cumpleaños</h1>
+            <h3 class="cita-poetica">"El día que llegaste, me convertí en tu instrumento para reposar y calmar"</h3>
+            <div class="cuerpo-carta">
+                <p>Tu forma de ser me enamora todos los días. Me enamora tu voz cuando me cuentas tu día, tus risitas, tus gestos y esa forma tan sincera de sentir.</p>
+                <p>Desde el día en que llegaste, entendí que no cualquiera tiene ese efecto tan bonito en mi corazón. Tú no sabes lo mucho que me haces feliz solo con estar.</p>
+                <p>Quisiera ser ese lugar seguro para ti. Quisiera poder abrazarte en esos días en los que cargas más de lo que deberías y ser ese refugio donde puedas soltar todo el peso del mundo.</p>
+                <p>Aunque no pueda bajarte las estrellas, sé que puedo darte algo igual de valioso: un cariño sincero y paciente que se queda a tu lado, de principio a fin.</p>
+                <p class="remate-carta">Eres la estrella más bonita que la vida me pudo poner cerquita, mi descanso y mi paz.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="frases" class="pantalla oculto">
+        <button class="btn-volver" onclick="irA('inicio')"><i class="fas fa-arrow-left"></i></button>
+        <div class="layout-moderno">
+            <div class="columna-lista scroll-suave">
+                <h3 class="titulo-seccion-rosa">Soundtrack de Nosotros</h3>
+                <div class="grupo-canciones">
+                    <div class="separador-aesthetic">✨ el comienzo</div>
+                    <div class="item-cancion" data-img="words">Words - F.R. David</div>
+                    <div class="item-cancion" data-img="romantic_dreams">Romantic Dreams - Deftones</div>
+                    <div class="item-cancion" data-img="diamant">Diamant - Rammstein</div>
+                    <div class="separador-aesthetic">💭 lo que siento</div>
+                    <div class="item-cancion" data-img="money">Money - The Drums</div>
+                    <div class="item-cancion" data-img="im_so_happy">I'm so Happy - EKKSTACY</div>
+                    <div class="item-cancion" data-img="quererte_tanto">Quererte Tanto - Shé</div>
+                    <div class="separador-aesthetic">🪐 tu efecto en mí</div>
+                    <div class="item-cancion" data-img="infamante">Pittura Infamante - Deftones</div>
+                    <div class="item-cancion" data-img="mathematics2">Spell of Mathematics - Deftones</div>
+                    <div class="item-cancion" data-img="quiero_perderme_contigo">Quiero Perderme Contigo - José José</div>
+                    <div class="separador-aesthetic">🛡️ mi promesa</div>
+                    <div class="item-cancion" data-img="te_comparto">Te Comparto - Virlan Garcia</div>
+                    <div class="item-cancion" data-img="entombed">Entombed - Deftones</div>
+                    <div class="separador-aesthetic">♾️ para siempre</div>
+                    <div class="item-cancion" data-img="tattoo">Tattoo - Rammstein</div>
+                    <div class="item-cancion" data-img="rosemary">Rosemary - Deftones</div>
+                    <div class="item-cancion" data-img="cuatro_vidas">Cuatro Vidas - Los Panchos</div>
+                </div>
+            </div>
+            <div class="columna-visual">
+                <div class="marco-disco-rosa">
+                    <img id="img-frases" src="imagenes/fondo_estrellas.jpg" alt="Música">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="refugio" class="pantalla oculto">
+        <div class="fondo-imagen-fija" style="background-image: url('imagenes/arullo_de_estrellas.jpg'); filter: brightness(0.3) sepia(0.2);"></div>
+        <button class="btn-volver" onclick="irA('inicio')"><i class="fas fa-arrow-left"></i></button>
+        <div class="layout-playlist">
+            <div class="columna-poema scroll-suave">
+                <h2 class="titulo-poema">Mi Lugar Seguro</h2>
+                <p class="instruccion-mini">(Toca las frases para escuchar)</p>
+                <p class="linea-poema">A veces te miro y <span class="trigger-audio" onclick="reproducirMuestra('creo_estar_soñando', 'soñando')">Creo Estar Soñando</span>, porque tenerte se siente irreal.</p>
+                <p class="linea-poema">Eres mi <span class="trigger-audio" onclick="reproducirMuestra('arullo_de_estrellas', 'arrullo')">Arrullo De Estrellas</span> en medio de tanto ruido, la calma que mi vida necesitaba.</p>
+                <p class="linea-poema">Tú te has convertido en <span class="trigger-audio" onclick="reproducirMuestra('mi_hogar', 'hogar')">Mi Hogar</span>, el único lugar donde realmente quiero estar.</p>
+                <p class="linea-poema">Dicen que nadie es indispensable, pero tú eres <span class="trigger-audio" onclick="reproducirMuestra('mi_otra_mitad', 'mitad')">Mi Otra Mitad</span> y siento que mi alma te reconoce de siempre.</p>
+                <p class="linea-poema"><span class="trigger-audio" onclick="reproducirMuestra('contigo_aprendi', 'contigo')">Contigo Aprendí</span> lo que es amar bonito, sin miedos.</p>
+                <p class="linea-poema">Eres mi <span class="trigger-audio" onclick="reproducirMuestra('pedacito_de_ciello', 'pedacito')">Pedacito de cielo</span> aquí en la tierra.</p>
+                <p class="linea-poema">Y te prometo cuidarte y elegirte <span class="trigger-audio" onclick="reproducirMuestra('hasta_la_muertte', 'muerte')">Hasta La Muerte</span>.</p>
+                <p class="linea-poema">Gracias por escribir conmigo <span class="trigger-audio" onclick="reproducirMuestra('la_mejor_de_ñas_historias', 'historia')">La Mejor De Las Historias</span>.</p>
+                <p class="linea-poema">Simplemente... <span class="trigger-audio" onclick="reproducirMuestra('brillas', 'brillas')">Brillas</span> con una luz que nadie más tiene.</p>
+                <p class="linea-poema"><span class="trigger-audio" onclick="reproducirMuestra('gracias_a_ti', 'gracias')">Gracias a Ti</span>, hoy entiendo por qué no funcionó con nadie más.</p>
+            </div>
+            <div class="columna-visual">
+                <div class="marco-disco-poema">
+                    <img id="img-poema" src="imagenes/fondo_estrellas.jpg" alt="Poema">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="aniversario" class="pantalla oculto">
+        <div class="fondo-monet-oscuro"></div> 
+        <div class="estrellas-caida"></div>
+        <div class="borde-decorativo"></div>
+        <button class="btn-volver" onclick="irA('inicio')"><i class="fas fa-arrow-left"></i></button>
+        <div class="contenedor-reproductor-monet">
+            <div id="letra-container">
+                <p id="letra-actual" class="letra-monet-rosa">Dale Play...</p>
+            </div>
+            <div id="zona-luz" class="contenedor-luz">
+                <div class="chispa-inicial"></div>
+                <div class="supernova oculto"></div>
+            </div>
+            <div id="mensaje-final-monet" class="oculto fade-in-up">
+                <p class="texto-espera">Tu regalo real te espera...</p>
+                <button class="btn-luz-final" onclick="mostrarMensajeFinal()">
+                    🔓 Abrir cuando estemos juntos
+                </button>
+            </div>
+            <div class="controles-audio-pro">
+                <audio id="musica-monet" controls><source src="audio/monet.mp3" type="audio/mpeg"></audio>
+            </div>
+        </div>
+    </section>
+
+    <section id="vlog" class="pantalla oculto">
+        <button class="btn-volver" onclick="irA('inicio')"><i class="fas fa-arrow-left"></i></button>
+        <div class="tarjeta-cristal">
+            <div id="paso1" class="paso-v">
+                <h2 class="titulo-principal" style="font-size: 2rem;">Hoy fue un día increíble...</h2>
+                <button class="btn-rose" onclick="nextV(2)">Continuar</button>
+            </div>
+            <div id="paso2" class="paso-v" style="display:none;">
+                <h2 class="titulo-principal" style="font-size: 2rem;">Pero sentía que faltaba algo para iluminar tu regreso a casa.</h2>
+                <button class="btn-rose" onclick="nextV(3)">Continuar</button>
+            </div>
+            <div id="paso3" class="paso-v" style="display:none;">
+                <h2 class="titulo-principal" style="font-size: 2rem;">No sabía cómo decirte todo lo que siento, así que decidí construirlo con mis manos.</h2>
+                <button class="btn-rose" onclick="nextV(4)">Ver Video</button>
+            </div>
+            <div id="paso4" class="paso-v" style="display:none;">
+                <video id="v-regalo" controls style="width: 100%; border-radius: 10px; border: 1px solid var(--rose-gold);">
+                    <source src="https://drive.google.com/uc?export=download&id=1SbLqueGJS4cnWjBkg5PZiqoEFRocA4LK" type="video/mp4">
+                    Tu navegador no soporta video.
+                </video>
+                <button class="btn-rose" onclick="nextV(5)" style="margin-top:20px;">Terminar</button>
+            </div>
+            <div id="paso5" class="paso-v" style="display:none;">
+                <h1 class="titulo-principal" style="color: var(--rose-gold);">Ahora, apaga la pantalla, cierra los ojos y extiende las manos.</h1>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
